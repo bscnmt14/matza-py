@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+matza_py/__init__.py
+matza_py/core.py
+matza_py.egg-info/PKG-INFO
+matza_py.egg-info/SOURCES.txt
+matza_py.egg-info/dependency_links.txt
+matza_py.egg-info/requires.txt
+matza_py.egg-info/top_level.txt
+tests/test_basic.py

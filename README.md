@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# matza-py
+DSP related python functions
+=======
 # dsp-lib
 
 A Python library for Digital Signal Processing (DSP).  
@@ -21,3 +25,4 @@ signal, t = dsp.sine_gen(f0=5, cycles=3, points_per=100, amplitude=1, plot=True)
 - Fourier transforms (`dft`, `idft`, `dtft`, `dft_fft`)
 - Filtering (Kaiser window, etc.)
 - Pole-zero maps
+>>>>>>> 0e5314b (Initial commit)
